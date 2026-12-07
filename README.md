@@ -2,7 +2,7 @@
   <img src="https://media.tenor.com/p51HUMLXK70AAAAC/hi-twice.gif" alt="A friendly wave hello" width="180">
 </p>
 
-<h1 align="center">hii, i'm David 👋</h1>
+<h1 align="center">hii, i'm jj4giya 👋</h1>
 
 <p align="center">
   <strong>@jj4giya</strong><br>
